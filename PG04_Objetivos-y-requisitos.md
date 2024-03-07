@@ -1,8 +1,7 @@
 ### Objetivos
-* Usar una herramienta software para aplicar el proceso de detección de defectos de diseño
+* Usar una aplicación software en el proceso de detección de defectos de diseño
 * Aprender a analizar y evaluar proyectos software utilizando defectos de diseño 
 * Analizar  medidas de código para detectar defectos
-###  Requisitos teóricos
 * Conocimiento de catálogos de defectos de código y técnicas de detección
 * Relación entre métricas y defectos de código de distintos autores
 * Criterios de clasificación de defectos de código

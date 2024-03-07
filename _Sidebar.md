@@ -1,4 +1,4 @@
-### PG_C02 Caracterización de herramientas de medida de código con Formato ISO 9126
+### PG_C02 Caracterización de aplicaciones de código con Formato ISO 9126
 * [Objetivos y requisitos](https://github.com/JesusGar13/DAAS_QA_P_2024/wiki/PG_C02_Objetivos-y-requisitos)
 * [Enunciado](https://github.com/JesusGar13/DAAS_QA_P_2024/wiki/PG_C02_Enunciado)
 * Resultados obtenidos por los estudiantes
@@ -13,6 +13,7 @@
 * Resultados obtenidos por los estudiantes
     * [Descripción de componentes](https://github.com/JesusGar13/DAAS_QA_P_2024/wiki/PG03_Componentes)
     * [Intervalos de medidas Orientadas a Objetos](https://github.com/JesusGar13/DAAS_QA_P_2024/wiki/PG03_Intervalos)
+    * [Conclusiones](https://github.com/JesusGar13/DAAS_QA_P_2024/wiki/PG_C03_Conclusiones)
 
 ***
 ### PG_C04 Evaluación de la facilidad de mantenimiento. Identificación de defectos de código.
@@ -21,4 +22,5 @@
 * Resultados obtenidos por los estudiantes
     * [Descripción de componentes](https://github.com/JesusGar13/DAAS_QA_P_2024/wiki/PG04_Componentes)
     * [Entidades con defectos](https://github.com/JesusGar13/DAAS_QA_P_2024/wiki/PG04_Entidades-con-defecto)
+     * [Conclusiones](https://github.com/JesusGar13/DAAS_QA_P_2024/wiki/PG_C04_Conclusiones)
 
