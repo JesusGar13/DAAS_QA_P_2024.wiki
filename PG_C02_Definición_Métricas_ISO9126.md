@@ -33,15 +33,15 @@
 | Fuente de medición   |                          |
 
 
-| Nombre medida 4      | 						  |
+| Nombre medida 4      | Características		  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | Contabilizar el número de características de la regla ISO9126 que la herramienta utiliza |
+| Método de aplicación | Se cuentan cuántas características implementa |
+| Medición fórmula     | X = nº características |
+| Interpretación       | X >= 0, siendo el peor de los casos 0 |
+| Tipo escala          | Ratio                    |
+| Tipo medida          | Cuantitativo             |
+| Fuente de medición   | Documento oficial de la herramienta |
 
 
 | Nombre medida 5      | Configuración de reglas						  |
