@@ -22,15 +22,15 @@
 | Fuente de medición   |                          |
 
 
-| Nombre medida 3      | 						  |
+| Nombre medida 3      |	Lenguajes de programación que soporta  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |	¿Con cuantos lenguajes trabaja la herramienta? |
+| Método de aplicación |    Contabilizar los lenguajes usados |
+| Medición fórmula     |    X nº de lenguajes en uso |
+| Interpretación       |    x > 0              |
+| Tipo escala          |    Ratio                 |
+| Tipo medida          |    Nominal               |
+| Fuente de medición   |    Documentación oficial de cada herramienta.|
 
 
 | Nombre medida 4      | Características		  |
