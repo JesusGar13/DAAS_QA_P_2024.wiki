@@ -44,15 +44,15 @@
 | Fuente de medición   |                          |
 
 
-| Nombre medida 5      | 						  |
+| Nombre medida 5      | Configuración de reglas						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Permite la configuración de reglas para el análisis?                         |
+| Método de aplicación | Probar si la herramienta permite la configuración de las reglas                         |
+| Medición fórmula     | X = Si o No                         |
+| Interpretación       | X = Si, se puede configurar  X = No, no se puede configurar                         |
+| Tipo escala          | 2 valores                         |
+| Tipo medida          | Nominal                         |
+| Fuente de medición   | Manual de la herramienta                         |
 
 
 | Nombre medida 6      | 						  |
