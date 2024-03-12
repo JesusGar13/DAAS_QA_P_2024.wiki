@@ -55,15 +55,15 @@
 | Fuente de medición   | Manual de la herramienta                         |
 
 
-| Nombre medida 6      | 						  |
+| Nombre medida 6      | Herramienta independiente o solo accesible desde el servicio on cloud						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Qué tipo de servicio ofrece la herramienta?                         |
+| Método de aplicación | Comprobar el tipo de servicio que ofrece: local o remoto                         |
+| Medición fórmula     | Local/on cloud                         |
+| Interpretación       | Mejor si ofrece ambos servicios                         |
+| Tipo escala          | Nominal                         |
+| Tipo medida          | 3 valores: local, on cloud, ambas                         |
+| Fuente de medición   | Manual de la herramienta                         |
 
 | Nombre medida 7     | 						  |
 |----------------------|--------------------------|
