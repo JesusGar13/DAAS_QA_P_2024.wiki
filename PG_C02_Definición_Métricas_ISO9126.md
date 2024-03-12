@@ -1,13 +1,13 @@
 
-| Nombre medida 1      | 						  |
+| Nombre medida 1      | 		badges			  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |   ¿Se crean insignias para el repositorio  |
+| Método de aplicación |   Permite cuantificar el numero de badges  |
+| Medición fórmula     |   X = nº de badges creados en el repositorio |
+| Interpretación       |   X > 0 A mayor mejor    |
+| Tipo escala          |   Ratio                  |
+| Tipo medida          |   Cuantitativo.    		  |
+| Fuente de medición   |   Documentación oficial de cada herramienta. |
 
 
 
