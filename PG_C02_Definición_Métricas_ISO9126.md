@@ -11,15 +11,15 @@
 
 
 
-| Nombre medida 2      | 						  |
+| Nombre medida 2      |Exportación de resultados (csv/html/xml/pdf)|
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |Determinar si la herramienta facilita la exportación de los resultados del análisis en diferentes formatos|
+| Método de aplicación |Se verifica si la herramienta admite la exportación de los resultados en uno o más formatos, como PDF, HTML, CSV o XML|
+| Medición fórmula     |X = True \|\| X = False|
+| Interpretación       |Si X es True, significa que la herramienta permite la exportación de los resultados; si es False, indica que no lo permite.|
+| Tipo escala          |La medida utiliza una escala de dos valores: Verdadero y Falso.|
+| Tipo medida          |Nominal|
+| Fuente de medición   |La información se obtiene de la documentación oficial de cada herramienta|
 
 
 | Nombre medida 3      |	Lenguajes de programación que soporta  |
