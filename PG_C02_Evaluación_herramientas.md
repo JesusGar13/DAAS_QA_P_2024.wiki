@@ -2,7 +2,7 @@
 |----------------------------|--------|----------|--------------|-----------|
 |Badges         		 		 |        |Si ![Badge codebeat](https://github.com/JesusGar13/DAAS_QA_P_2024/blob/main/Imagenes/badget_codebeat.png)     |		        |	        | 
 |Exportación de resultados	 |        | 	     |		        |	        | 
-|Lenguajes de programación soportados|        | 	     |		        |	        | 
+|Lenguajes de programación soportados|        |Swift, Objective-C, Go, Ruby, Python, Java, Kotlin, Javascript, Typescript, Elixir|		        |	        | 
 |Características				 |        | 	     |		        |	        | 
 |Configuración de reglas		 |        | 	     |		        |	        | 
 |Herramienta independiente o solo accesible desde el servicio on cloud|        | 	     |		        |	        | 
