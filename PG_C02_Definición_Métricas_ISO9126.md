@@ -79,7 +79,7 @@
 |----------------------|--------------------------|
 | Propósito            |Analizar las distintas métricas de calidad sobre un código que soporta cada herramienta|
 | Método de aplicación |Listar el número de métricas de medición de calidad soportadas|
-| Medición fórmula     |Número de métricas de medición de calidad soportadas|
+| Medición fórmula     |X = Número de métricas de medición de calidad soportadas|
 | Interpretación       |Cuanto mayor sea X, de más metricas de medición de la calidad de un código disponfremos y y mayor será la capacidad de evaluación de la herramienta en términos de calidad del código. |
 | Tipo escala          |Ratio|
 | Tipo medida          |Cuantitativo|
