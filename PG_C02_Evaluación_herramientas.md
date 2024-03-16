@@ -7,6 +7,6 @@
 |Configuración de reglas		 |    SI, se permite configurar distintas reglas, llamadas: Gate policies, coding standards y bulk copy patterns    | Permite la configuración de reglas personalizadas 	     |		        |	 Si       | 
 |Herramienta independiente o solo accesible desde el servicio on cloud|    Local y On Cloud (ambas)    |Servicio On cloud|		        |	Ambos        | 
 |Deuda Técnica				 |    Si    | 	No     |		        |	Si        |
-|Métricas soportadas				 |        | 	Assignment Branch Condition, Cyclomatic complexity, Lines of code, Arity, Number of return values, Maximum block nesting, Code duplication|		        |	8        | 
+|Métricas soportadas				 |   Grade, Issues, Complexity, Duplication, Code coverage     | 	Assignment Branch Condition, Cyclomatic complexity, Lines of code, Arity, Number of return values, Maximum block nesting, Code duplication|		        |	8        | 
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
