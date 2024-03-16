@@ -1,6 +1,6 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-|Badges         		 		 |        |Si ![Badge codebeat](https://github.com/JesusGar13/DAAS_QA_P_2024/blob/main/Imagenes/badget_codebeat.png)     |		        |	Si        | 
+|Badges         		 		 |  Si  [![Codacy Badge](https://app.codacy.com/project/badge/Grade/d69b9f17ee854c41adf55ee498a2afcd)](https://app.codacy.com/gh/JesusGar13/poolobject/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)    |Si ![Badge codebeat](https://github.com/JesusGar13/DAAS_QA_P_2024/blob/main/Imagenes/badget_codebeat.png)     |		        |	Si        | 
 |Exportación de resultados	 |        |No, únicamente permite la visualización del reporte a través de su página web|		        |	Si        | 
 |Lenguajes de programación soportados|        |Swift, Objective-C, Go, Ruby, Python, Java, Kotlin, Javascript, Typescript, Elixir|		        |	31        | 
 |Características				 |        |Mantenibilidad (code duplication, cyclomatic complexity, lines of code ), eficiencia (lines of code, maximum block nesting), usabilidad (Arity)  	     |		        |	9        | 
