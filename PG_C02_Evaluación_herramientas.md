@@ -31,6 +31,8 @@
 
 **Métricas soportadas**:
 
+**Bibliografía**:
+
 ## Codebeat
 
 **Badges**:
@@ -49,6 +51,8 @@
 
 **Métricas soportadas**:
 
+**Bibliografía**:
+
 ## Code Climate
 
 **Badges**:
@@ -65,7 +69,9 @@
 
 **Deuda Técnica**:
 
-**Métricas soportadas**:  
+**Métricas soportadas**:
+
+**Bibliografía**:  
 
 ## SonarQube
 
@@ -83,4 +89,6 @@
 
 **Deuda Técnica**:
 
-**Métricas soportadas**:    
+**Métricas soportadas**:
+
+**Bibliografía**:    
