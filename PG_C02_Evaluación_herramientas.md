@@ -72,7 +72,7 @@
 
 **Métricas soportadas**: Maintainability, test coverage, code smells, duplication, issues, lines of code, Churn vs maintainability
 
-**Bibliografía**: [Code Climate Documentation] (https://docs.codeclimate.com/)
+**Bibliografía**: [Code Climate Documentation](https://docs.codeclimate.com/)
 
 ## SonarQube
 
