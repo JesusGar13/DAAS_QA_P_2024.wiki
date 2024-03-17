@@ -9,4 +9,46 @@
 |Deuda Técnica				 |    Si    | 	No     |		        |	Si        |
 |Métricas soportadas				 |   Grade, Issues, Complexity, Duplication, Code coverage     | 	Assignment Branch Condition, Cyclomatic complexity, Lines of code, Arity, Number of return values, Maximum block nesting, Code duplication|		        |	9: Complexity, Duplications, Issues, Maintainability, Quality Gates, Reliability, Security, Size, Tests        | 
 
-** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
+** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo.
+
+# Explicación en detalle de cada métrica
+
+## Codacy
+**Badges**:
+**Exportación de resultados**:
+**Lenguajes de programación soportados**:
+**Características**:
+**Configuración de reglas**:
+**Herramienta independiente o solo accesible desde el servicio on cloud**:
+**Deuda Técnica**:
+**Métricas soportadas**:
+
+## Codebeat
+**Badges**:
+**Exportación de resultados**:
+**Lenguajes de programación soportados**:
+**Características**:
+**Configuración de reglas**:
+**Herramienta independiente o solo accesible desde el servicio on cloud**:
+**Deuda Técnica**:
+**Métricas soportadas**:
+
+## Code Climate
+**Badges**:
+**Exportación de resultados**:
+**Lenguajes de programación soportados**:
+**Características**:
+**Configuración de reglas**:
+**Herramienta independiente o solo accesible desde el servicio on cloud**:
+**Deuda Técnica**:
+**Métricas soportadas**:  
+
+## SonarQube
+**Badges**:
+**Exportación de resultados**:
+**Lenguajes de programación soportados**:
+**Características**:
+**Configuración de reglas**:
+**Herramienta independiente o solo accesible desde el servicio on cloud**:
+**Deuda Técnica**:
+**Métricas soportadas**:    
