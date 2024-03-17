@@ -1,6 +1,6 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-|Badges         		 		 |  Si  [![Codacy Badge](https://app.codacy.com/project/badge/Grade/d69b9f17ee854c41adf55ee498a2afcd)](https://app.codacy.com/gh/JesusGar13/poolobject/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)    |Si ![Badge codebeat](https://github.com/JesusGar13/DAAS_QA_P_2024/blob/main/Imagenes/badget_codebeat.png)     |	2	        |	 11       | 
+|Badges         		 		 |  Si  [![Codacy Badge](https://app.codacy.com/project/badge/Grade/d69b9f17ee854c41adf55ee498a2afcd)](https://app.codacy.com/gh/JesusGar13/poolobject/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)    | 1 |	2	        |	 11       | 
 |Exportación de resultados	 |  Si. Se permite la generacion de informes de calildad de codigo en formato CSV      |No, únicamente permite la visualización del reporte a través de su página web|False. Es posible visualizar los reportes por medio de la página web.		        |	Si, es posible generar reportes en formato PDF         | 
 |Lenguajes de programación soportados| 49 Lenguajes: Apex, AsuncAPI, AWS cloudFormation, Azure Resource Manager Templates, C, C++, CoffeScript, Crystal, CSS, Dart, Dockfile, Elixir, Github Actions, Go, Groovy, Heim, Java, JavaScript, JSON, JSP, kotlin, Kubernetes, Less, Mardown, objetive-C, OpenAPI, PHP, PL/SQL, PostgresSQL, PowerShell, Python, ruby, rust, Sass, Scala, Serveriess Framework, Shell, Swift, Terraform, Transact-SQL, TypeScript, Unity, Velocity, Visual basic, VisualForce, XML, XSL y YAML       |Swift, Objective-C, Go, Ruby, Python, Java, Kotlin, Javascript, Typescript, Elixir|11. Ruby, Python, PHP, JavaScript, Java, TypeScript, GoLang, Swift, Scala, Kotlin, C#		        |	33. ABAP, Apex, Azure Resource Manager, C, C++, CloudFormation, COBOL, C#, CSS, Docker, Flex, Go, HTML, Java, JavaScript, Kotlin, Kubernetes, Objective-C, PHP, PLI, PLSQL, Python, RPG, Ruby, Scala, Secrets, Swift, Terraform, TypeScript, TSQL, VB.NET, VB6, XML	| 
 |Características				 |   5 Caracteristicas: funcionalidad, fiabilidad, usabilidad, mantenibilidad, portabilidad     |Mantenibilidad (code duplication, cyclomatic complexity, lines of code ), eficiencia (lines of code, maximum block nesting), usabilidad (Arity)  	     |		        |	6: Mantenibilidad, Funcionalidad, Fiabilidad, Usabilidad, Eficiencia, Portabilidad        | 
@@ -15,7 +15,7 @@
 
 ## Codacy
 
-**Badges**:
+**Badges**: 
 
 **Exportación de resultados**:
 
@@ -35,7 +35,7 @@
 
 ## Codebeat
 
-**Badges**:
+**Badges**: [![codebeat badge](https://codebeat.co/badges/42ddde30-8bff-4e59-add4-bcaea56b8e98)](https://codebeat.co/projects/github-com-sermare16-poolobject-master)
 
 **Exportación de resultados**:
 
