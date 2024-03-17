@@ -7,7 +7,7 @@
 |Configuración de reglas		 |    Si   | Si 	     |		Si        |	 Si       | 
 |Herramienta independiente o solo accesible desde el servicio on cloud|    Local y On Cloud (ambas)    |Servicio On cloud|		        |	Local y On Cloud        | 
 |Deuda Técnica				 |    Si    | 	No     |	Si	        |	Si        |
-|Métricas soportadas				 |   5     | 7 |		        |	9        | 
+|Métricas soportadas				 |   5     | 7 |	7	        |	9        | 
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo.
 
@@ -70,7 +70,7 @@
 
 **Deuda Técnica**: Si, permite visualizar los valores en un gráfico
 
-**Métricas soportadas**:
+**Métricas soportadas**: Maintainability, test coverage, code smells, duplication, issues, lines of code, Churn vs maintainability
 
 **Bibliografía**: [Code Climate Documentation] (https://docs.codeclimate.com/)
 
