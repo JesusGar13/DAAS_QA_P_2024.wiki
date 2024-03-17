@@ -1,13 +1,13 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-|Badges         		 		 |  Si  [![Codacy Badge](https://app.codacy.com/project/badge/Grade/d69b9f17ee854c41adf55ee498a2afcd)](https://app.codacy.com/gh/JesusGar13/poolobject/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)    | 1 |	2	        |	 11       | 
-|Exportación de resultados	 |  Si. Se permite la generacion de informes de calildad de codigo en formato CSV      |False|False. Es posible visualizar los reportes por medio de la página web.		        |	Si, es posible generar reportes en formato PDF         | 
-|Lenguajes de programación soportados| 49 Lenguajes: Apex, AsuncAPI, AWS cloudFormation, Azure Resource Manager Templates, C, C++, CoffeScript, Crystal, CSS, Dart, Dockfile, Elixir, Github Actions, Go, Groovy, Heim, Java, JavaScript, JSON, JSP, kotlin, Kubernetes, Less, Mardown, objetive-C, OpenAPI, PHP, PL/SQL, PostgresSQL, PowerShell, Python, ruby, rust, Sass, Scala, Serveriess Framework, Shell, Swift, Terraform, Transact-SQL, TypeScript, Unity, Velocity, Visual basic, VisualForce, XML, XSL y YAML       |10|11. Ruby, Python, PHP, JavaScript, Java, TypeScript, GoLang, Swift, Scala, Kotlin, C#		        |	33. ABAP, Apex, Azure Resource Manager, C, C++, CloudFormation, COBOL, C#, CSS, Docker, Flex, Go, HTML, Java, JavaScript, Kotlin, Kubernetes, Objective-C, PHP, PLI, PLSQL, Python, RPG, Ruby, Scala, Secrets, Swift, Terraform, TypeScript, TSQL, VB.NET, VB6, XML	| 
-|Características				 |   5 Caracteristicas: funcionalidad, fiabilidad, usabilidad, mantenibilidad, portabilidad     |3|		        |	6: Mantenibilidad, Funcionalidad, Fiabilidad, Usabilidad, Eficiencia, Portabilidad        | 
-|Configuración de reglas		 |    SI, se permite configurar distintas reglas, llamadas: Gate policies, coding standards y bulk copy patterns    | Si 	     |		        |	 Si, permite la configuracion de reglas       | 
+|Badges         		 		 |  1    | 1 |	2	        |	 11       | 
+|Exportación de resultados	 |  True     |False|False. Es posible visualizar los reportes por medio de la página web.		        |	Si, es posible generar reportes en formato PDF         | 
+|Lenguajes de programación soportados| 49        |10|11. Ruby, Python, PHP, JavaScript, Java, TypeScript, GoLang, Swift, Scala, Kotlin, C#		        |	33. ABAP, Apex, Azure Resource Manager, C, C++, CloudFormation, COBOL, C#, CSS, Docker, Flex, Go, HTML, Java, JavaScript, Kotlin, Kubernetes, Objective-C, PHP, PLI, PLSQL, Python, RPG, Ruby, Scala, Secrets, Swift, Terraform, TypeScript, TSQL, VB.NET, VB6, XML	| 
+|Características				 |  5    |3|		        |	6: Mantenibilidad, Funcionalidad, Fiabilidad, Usabilidad, Eficiencia, Portabilidad        | 
+|Configuración de reglas		 |    Si   | Si 	     |		        |	 Si, permite la configuracion de reglas       | 
 |Herramienta independiente o solo accesible desde el servicio on cloud|    Local y On Cloud (ambas)    |Servicio On cloud|		        |	Local y On Cloud        | 
 |Deuda Técnica				 |    Si    | 	No     |		        |	Si        |
-|Métricas soportadas				 |   Grade, Issues, Complexity, Duplication, Code coverage     | 7 |		        |	9: Complexity, Duplications, Issues, Maintainability, Quality Gates, Reliability, Security, Size, Tests        | 
+|Métricas soportadas				 |   5     | 7 |		        |	9: Complexity, Duplications, Issues, Maintainability, Quality Gates, Reliability, Security, Size, Tests        | 
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo.
 
@@ -15,23 +15,23 @@
 
 ## Codacy
 
-**Badges**: 
+**Badges**: Si  [![Codacy Badge](https://app.codacy.com/project/badge/Grade/d69b9f17ee854c41adf55ee498a2afcd)](https://app.codacy.com/gh/JesusGar13/poolobject/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
 
-**Exportación de resultados**:
+**Exportación de resultados**: Si. Se permite la generacion de informes de calildad de codigo en formato CSV 
 
-**Lenguajes de programación soportados**:
+**Lenguajes de programación soportados**: Lenguajes: Apex, AsuncAPI, AWS cloudFormation, Azure Resource Manager Templates, C, C++, CoffeScript, Crystal, CSS, Dart, Dockfile, Elixir, Github Actions, Go, Groovy, Heim, Java, JavaScript, JSON, JSP, kotlin, Kubernetes, Less, Mardown, objetive-C, OpenAPI, PHP, PL/SQL, PostgresSQL, PowerShell, Python, ruby, rust, Sass, Scala, Serveriess Framework, Shell, Swift, Terraform, Transact-SQL, TypeScript, Unity, Velocity, Visual basic, VisualForce, XML, XSL y YAML
 
-**Características**:
+**Características**: 5 Caracteristicas: funcionalidad, fiabilidad, usabilidad, mantenibilidad, portabilidad 
 
-**Configuración de reglas**:
+**Configuración de reglas**: SI, se permite configurar distintas reglas, llamadas: Gate policies, coding standards y bulk copy patterns 
 
 **Herramienta independiente o solo accesible desde el servicio on cloud**:
 
-**Deuda Técnica**:
+**Deuda Técnica**: Permite controlar/reducir a traves de un ciclo automatizado
 
-**Métricas soportadas**:
+**Métricas soportadas**: Grade, Issues, Complexity, Duplication, Code coverage
 
-**Bibliografía**:
+**Bibliografía**: [codacy documentacion](https://docs.codacy.com/)
 
 ## Codebeat
 
