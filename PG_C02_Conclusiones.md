@@ -14,7 +14,11 @@ En resumen, SonarQube es una herramienta muy util para la evaluación de la cali
 
 ## Conclusiones Codacy
 
+La herramienta Codacy es una herramienta esencial para equipos de desarrollo de software, ya que ofrece una amplia gama de funcionalidades que permiten identificar y corregir diversas deficiencias en el código (tales como errores, vulnerabilidades, estilo de código, etc.). Además, proporciona métricas claras y comprensibles sobre la calidad del código, lo que facilita la evaluación rápida del estado del mismo y la toma de medidas para mejorarlo.
 
+La capacidad de Codacy para ofrecer información precisa y detallada fomenta la colaboración entre equipos, lo que resulta en la entrega de productos de alta calidad. Además, su integración con una variedad de sistemas y herramientas de desarrollo, como GitHub, GitLab, Bitbucket, entre otros, simplifica su adopción en cualquier entorno de desarrollo.
+
+En resumen, Codacy es una herramienta para evaluar y mejorar la calidad del código, impulsando la eficiencia y la excelencia en el desarrollo de software. Su uso puede marcar una gran diferencia en términos de calidad, fiabilidad y productividad en el proceso de desarrollo.
 
 ## Conclusiones Code Climate
 
