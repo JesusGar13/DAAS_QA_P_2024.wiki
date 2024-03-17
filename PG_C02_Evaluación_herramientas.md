@@ -14,41 +14,73 @@
 # Explicación en detalle de cada métrica
 
 ## Codacy
+
 **Badges**:
+
 **Exportación de resultados**:
+
 **Lenguajes de programación soportados**:
+
 **Características**:
+
 **Configuración de reglas**:
+
 **Herramienta independiente o solo accesible desde el servicio on cloud**:
+
 **Deuda Técnica**:
+
 **Métricas soportadas**:
 
 ## Codebeat
+
 **Badges**:
+
 **Exportación de resultados**:
+
 **Lenguajes de programación soportados**:
+
 **Características**:
+
 **Configuración de reglas**:
+
 **Herramienta independiente o solo accesible desde el servicio on cloud**:
+
 **Deuda Técnica**:
+
 **Métricas soportadas**:
 
 ## Code Climate
+
 **Badges**:
+
 **Exportación de resultados**:
+
 **Lenguajes de programación soportados**:
+
 **Características**:
+
 **Configuración de reglas**:
+
 **Herramienta independiente o solo accesible desde el servicio on cloud**:
+
 **Deuda Técnica**:
+
 **Métricas soportadas**:  
 
 ## SonarQube
+
 **Badges**:
+
 **Exportación de resultados**:
+
 **Lenguajes de programación soportados**:
+
 **Características**:
+
 **Configuración de reglas**:
+
 **Herramienta independiente o solo accesible desde el servicio on cloud**:
+
 **Deuda Técnica**:
+
 **Métricas soportadas**:    
