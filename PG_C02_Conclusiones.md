@@ -114,3 +114,5 @@ Permite integrarse con otras herramientas de desarrollo, lo cual permite una có
 Finalmente, podemos decir que Code climate es una gran herramienta que nos permite detectar problemas en un momento temprano del desarrollo software, determinando así en una mejora de calidad y rendimiento.
 
 ## Conclusión de general 
+
+Si bien todas estas herramientas ofrecen características útiles, SonarQube destaca como la opción líder debido a su robustez, flexibilidad y capacidad para proporcionar análisis detallados de calidad de código. Su amplia gama de reglas predefinidas, su capacidad de personalización y su enfoque en la mejora continua del código lo convierten en una herramienta invaluable para mantener estándares elevados de desarrollo de software. Por lo tanto, SonarQube se destaca como la mejor opción para aquellos que buscan optimizar la calidad y la seguridad del código en sus proyectos de desarrollo.
