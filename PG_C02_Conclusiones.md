@@ -95,6 +95,22 @@ En resumen, Codacy es una herramienta para evaluar y mejorar la calidad del cód
 
 ## Conclusiones Code Climate
 
+Code climate es una importante herramienta que permite analizar el código fuente y ayuda a la mejora de la calidad de nuestro proyecto software. Gracias a esto, el usuario puede determinar cuáles son los defectos más importantes que se deben modificar. De esta forma mejoramos el rendimiento y la seguridad de nuestro programa.
 
+Algunas de las características que Code climate posee son las siguientes:
+
+### Análisis Automátizado
+
+Code climate realiza de forma automática el análisis del código, de forma que recibes una retroalimentación instantánea de la calidad del código cada vez que se haya realizado un cambio en este.
+
+### Puntuaciones y Métricas
+
+Se encarga de cuantificar medidas relacionadas como la duplicación del código, la complejidad ciclomática o la cobertura de pruebas, de tal forma que podamos centrarnos en el defecto más sustancial.
+
+### Integraciones con Herramientas de Desarrollo
+
+Permite integrarse con otras herramientas de desarrollo, lo cual permite una cómoda progresión del desarrollo software sin preocupaciones a la hora de compatibilidades con las diferentes herramientas utilizadas.
+
+Finalmente, podemos decir que Code climate es una gran herramienta que nos permite detectar problemas en un momento temprano del desarrollo software, determinando así en una mejora de calidad y rendimiento.
 
 ## Conclusión de general 
