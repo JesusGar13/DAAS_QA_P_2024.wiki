@@ -1,8 +1,8 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
 |Badges         		 		 |  1    | 1 |	2	        |	 11       | 
-|Exportación de resultados	 |  True     |False|False. Es posible visualizar los reportes por medio de la página web.		        |	True         | 
-|Lenguajes de programación soportados| 49        |10|11. Ruby, Python, PHP, JavaScript, Java, TypeScript, GoLang, Swift, Scala, Kotlin, C#		        |	33	| 
+|Exportación de resultados	 |  True     |False|False		        |	True         | 
+|Lenguajes de programación soportados| 49        |10|11		        |	33	| 
 |Características				 |  5    |3|		        |	6        | 
 |Configuración de reglas		 |    Si   | Si 	     |		        |	 Si       | 
 |Herramienta independiente o solo accesible desde el servicio on cloud|    Local y On Cloud (ambas)    |Servicio On cloud|		        |	Local y On Cloud        | 
@@ -57,9 +57,9 @@
 
 **Badges**:
 
-**Exportación de resultados**: 
+**Exportación de resultados**: Es posible visualizar los reportes por medio de la página web
 
-**Lenguajes de programación soportados**:
+**Lenguajes de programación soportados**: Ruby, Python, PHP, JavaScript, Java, TypeScript, GoLang, Swift, Scala, Kotlin, C#
 
 **Características**:
 
@@ -71,7 +71,7 @@
 
 **Métricas soportadas**:
 
-**Bibliografía**:  
+**Bibliografía**: [Code Climate Documentation] (https://docs.codeclimate.com/)
 
 ## SonarQube
 
