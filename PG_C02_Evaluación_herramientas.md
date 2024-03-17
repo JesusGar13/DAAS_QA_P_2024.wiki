@@ -55,7 +55,8 @@
 
 ## Code Climate
 
-**Badges**:
+**Badges**: [![Maintainability](https://api.codeclimate.com/v1/badges/aacb7097296d18f8bba7/maintainability)](https://codeclimate.com/github/cmo1004/poolobject2/maintainability)
+[![Test Coverage](https://api.codeclimate.com/v1/badges/aacb7097296d18f8bba7/test_coverage)](https://codeclimate.com/github/cmo1004/poolobject2/test_coverage)
 
 **Exportación de resultados**: Es posible visualizar los reportes por medio de la página web
 
