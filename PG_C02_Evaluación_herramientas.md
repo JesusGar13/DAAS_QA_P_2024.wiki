@@ -1,5 +1,7 @@
 [Vídeo Codebeat Sergio Martín Reizábal](https://universidaddeburgos-my.sharepoint.com/:v:/g/personal/smr1008_alu_ubu_es/EeM4Q6Y7CiFKl-F980-w9ocBTpHDyrztsSJyzWepQZIxjA?e=8L0M1O)
 
+[Vídeo SonarQube Javier Pampliega Garcia](https://universidaddeburgos-my.sharepoint.com/:v:/g/personal/jpg1011_alu_ubu_es/EYViAnpdeg9CveKMWK3QYNABNLm093_MZSX_9D6gW0GrNA?e=H2N8P4)
+
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
 |Badges         		 		 |  1    | 1 |	2	        |	 11       | 
