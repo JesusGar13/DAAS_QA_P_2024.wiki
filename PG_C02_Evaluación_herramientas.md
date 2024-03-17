@@ -3,7 +3,7 @@
 |Badges         		 		 |  1    | 1 |	2	        |	 11       | 
 |Exportación de resultados	 |  True     |False|False		        |	True         | 
 |Lenguajes de programación soportados| 49        |10|11		        |	33	| 
-|Características				 |  5    |3|		        |	6        | 
+|Características				 |  5    |3|4		        |	6        | 
 |Configuración de reglas		 |    Si   | Si 	     |		        |	 Si       | 
 |Herramienta independiente o solo accesible desde el servicio on cloud|    Local y On Cloud (ambas)    |Servicio On cloud|		        |	Local y On Cloud        | 
 |Deuda Técnica				 |    Si    | 	No     |		        |	Si        |
@@ -61,7 +61,7 @@
 
 **Lenguajes de programación soportados**: Ruby, Python, PHP, JavaScript, Java, TypeScript, GoLang, Swift, Scala, Kotlin, C#
 
-**Características**:
+**Características**: Mantenibilidad, funcionalidad, eficiencia y fiabilidad
 
 **Configuración de reglas**:
 
