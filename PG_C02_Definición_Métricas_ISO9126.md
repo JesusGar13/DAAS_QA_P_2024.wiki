@@ -69,8 +69,8 @@
 |----------------------|--------------------------|
 | Propósito            |Evaluar la cantidad de deuda técnica acumulada en el desarrollo de un producto software|
 | Método de aplicación |Analizar el código y sobretodo el proceso de desarrollo para identificar áreas de deuda técnica (Deuda técnica intencionada o no intencionada)|
-| Medición fórmula     |X = Sumatoria de las áreas de deuda técnica identificadas|
-| Interpretación       |Cuanto mayor sea X, mayor será la cantidad de deuda técnica acumulada, lo que puede afectar la calidad del software y aumentar los costos de mantenimiento en el futuro|
+| Medición fórmula     |X = Si o No|
+| Interpretación       |Si X=Si, la herramienta soporta la caracteracterística de deuda técnica, en caso contrario, no la soporta|
 | Tipo escala          |Ratio|
 | Tipo medida          |Cuantitativo|
 | Fuente de medición   |Mediante el análisis del código y del proceso de desarrollo|
