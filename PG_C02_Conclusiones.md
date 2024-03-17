@@ -18,7 +18,8 @@ Proporciona exclusivamente un servicio basado en la nube (cloud), lo que implica
 
 Respecto a las métricas que analiza se pueden dividir en dos tipos según su nivel de aplicación:
 
-### Function-level metrics
+
+<h3 style="color:red">Function-level metrics</h3>
 
 Estas métricas se aplican a nivel de funciones individuales dentro del código.
 
