@@ -82,7 +82,7 @@
 
 ## SonarQube
 
-**Badges**: Si, disponde de numerosos badges para proprocionar informacion acerca del estado de calidad del producto
+**Badges**: [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=Pamplii17_poolobject&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=Pamplii17_poolobject) [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=Pamplii17_poolobject&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=Pamplii17_poolobject)
 
 **Exportación de resultados**: Si, es posible generar reportes en formato PDF
 
