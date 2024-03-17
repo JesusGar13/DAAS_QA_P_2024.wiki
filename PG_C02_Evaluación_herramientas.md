@@ -5,7 +5,7 @@
 |Lenguajes de programación soportados| 49        |10|11		        |	33	| 
 |Características				 |  5    |3|4		        |	6        | 
 |Configuración de reglas		 |    Si   | Si 	     |		Si        |	 Si       | 
-|Herramienta independiente o solo accesible desde el servicio on cloud|    Local y On Cloud (ambas)    |Servicio On cloud|		        |	Local y On Cloud        | 
+|Herramienta independiente o solo accesible desde el servicio on cloud|    Local y On Cloud (ambas)    |Servicio On cloud| On cloud		        |	Local y On Cloud        | 
 |Deuda Técnica				 |    Si    | 	No     |	Si	        |	Si        |
 |Métricas soportadas				 |   5     | 7 |	7	        |	9        | 
 
@@ -66,7 +66,7 @@
 
 **Configuración de reglas**: Si, permite configurar distintas reglas mediante filtros que confugura el propio usuario
 
-**Herramienta independiente o solo accesible desde el servicio on cloud**:
+**Herramienta independiente o solo accesible desde el servicio on cloud**: On cloud
 
 **Deuda Técnica**: Si, permite visualizar los valores en un gráfico
 
