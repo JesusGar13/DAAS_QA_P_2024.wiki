@@ -2,6 +2,8 @@
 
 [Vídeo SonarQube Javier Pampliega Garcia](https://universidaddeburgos-my.sharepoint.com/:v:/g/personal/jpg1011_alu_ubu_es/EYViAnpdeg9CveKMWK3QYNABNLm093_MZSX_9D6gW0GrNA?e=H2N8P4)
 
+[Vídeo Code Climate Celia Martínez Ortega](https://universidaddeburgos-my.sharepoint.com/:v:/g/personal/cmo1004_alu_ubu_es/ETXhg8sfzCtOvHJERKFls9sBte8QnjAcfa1TTiI6QrPKCA?e=9xLXhW)
+
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
 |Badges         		 		 |  1    | 1 |	2	        |	 11       | 
