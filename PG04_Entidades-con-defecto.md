@@ -26,9 +26,9 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|     Large Class       |   Clase        |  scr\com\chess\pgn\PGNUtilities.java           | 1-298         |  N/A                       |     PMD               |
+|     Large Class       |   Clase        |  [com.chess.pgn.PGNUtilities.java](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/pgn/PGNUtilities.java)           | line 1-298         |  Visto en código                       |     PMD               |
 | exceso de comentarios | clase | [com.chess.engine.bitboards.chessBitSet.java](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/ChessBitSet.java) | line 4-38 | Visto en codigo | PMD |
-|            |           |             |          |                         |                    |
+|  Long Method          |   Clase        |  [com.chess.engine.bitboards.Bitboard.java](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java)           | line 211-341         |    Visto en código                     |  PMD                  |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
