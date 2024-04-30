@@ -100,7 +100,7 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 |Message Chains|Clase|com.chess.engine.classic.board.boardUtils|[93-122](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/BoardUtils.java)|CBO, RPC|          PMD          |
-|     Feature envy       |    Método     |     [/src/com/chess/gui/Table.java]()        |    128-134      |      CBO, LCOM                   |     Mediante los valores de las métricas CBO Y LCOM proporcionadas por la herramienta SourceMeter. CBO nos arroja un valor de 15 (más alto que el recomendado por SourceMeter, que es <10) y LCOM nos arroja un valor de 5 (más alto que el recomendado por SourceMeter, es es < 1)               |
+|     Feature envy       |    Método     |     [/src/com/chess/gui/Table.java](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/gui/Table.java)        |    128-134      |      CBO, LCOM                   |     Mediante los valores de las métricas CBO Y LCOM proporcionadas por la herramienta SourceMeter. CBO nos arroja un valor de 15 (más alto que el recomendado por SourceMeter, que es <10) y LCOM nos arroja un valor de 5 (más alto que el recomendado por SourceMeter, es es < 1)               |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
